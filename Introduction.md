@@ -1,5 +1,3 @@
-# Introduction
-
 ### Key Features:
  - **Enhance Map Creation**: Add complex, automated systems and behaviors to your maps—perfect for custom adventures, puzzles, and challenges.
  - **Server Management**: Automate server maintenance tasks such as player teleportation, dynamic permissions adjustment, event-triggered actions, and in-game announcements.
