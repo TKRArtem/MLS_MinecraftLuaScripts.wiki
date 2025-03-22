@@ -7,7 +7,8 @@ Below are all the classes and their fields.
 Represents the server in Minecraft.
 
 ### Functions:
- - getWorld() - Retrieves the dimension world by its ID.
+ - getWorld()
+    - Retrieves the dimension world by its ID.
     - **Arguments:**
        - dimensionID (`number`) - The ID of the dimension.
     - **Returns:** [`World`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#world) or `nil`
@@ -17,12 +18,14 @@ Represents the Minecraft dimension world.
 
 ### Functions:
 
- - #### executeCommand() - Executes a command on the server.
+ - #### executeCommand() 
+    - Executes a command on the server.
     - **Arguments:**
        - `command` (`string`) - The Minecraft command to execute (without the '/').
        - `blockPos` ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos), optional) - The position where the command will be executed (Default: 0, 0, 0).
     - **Returns**: `nil`
- - #### createExplosion() - Creates an explosion in the world.
+ - #### createExplosion()
+    - Creates an explosion in the world.
     - **Arguments:**
        - blockPos ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The world position where the explosion occurs.
        - strength (`number`, optional) - The strength of the explosion (Default: 4.0).
@@ -31,23 +34,30 @@ Represents the Minecraft dimension world.
           - `destroy` - Destroys blocks without dropping loot.
           - `none` - Only triggers the explosion effect, no block destruction.
     - **Returns**: `nil`
- - #### canBlockSeeSky() - Checks if the block has a clear line of sight to the sky.
+ - #### canBlockSeeSky()
+    - Checks if the block has a clear line of sight to the sky.
     - **Arguments:**
        - blockPos ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The position of the block.
     - **Returns**: `boolean`
- - #### getSpawnPosition() - Retrieves the spawn position.
+ - #### getSpawnPosition()
+    - Retrieves the spawn position.
     - **Returns**: [`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)
- - #### getCurrentTime() - Gets the current time in the world.
+ - #### getCurrentTime()
+    - Gets the current time in the world.
     - **Returns**: `number`
- - #### getWorldID() - Retrieves the world ID.
+ - #### getWorldID()
+    - Retrieves the world ID.
     - **Returns**: `number` or `nil`
- - #### getGameRuleValue() - Retrieves the value of a specified game rule.
+ - #### getGameRuleValue()
+    - Retrieves the value of a specified game rule.
     - **Arguments:**
        - gameRule (`string`) - The name of the game rule whose value is being retrieved.
     - **Returns**: `number`, `boolean`, `string`, or `nil`
- - #### getMoonPhaseFactor() - Retrieves the current moon phase factor.
+ - #### getMoonPhaseFactor()
+    - Retrieves the current moon phase factor.
     - **Returns**: `number`
- - #### getRedstonePower() - Retrieves the redstone power level of a given block.
+ - #### getRedstonePower()
+    - Retrieves the redstone power level of a given block.
     - **Arguments:**
        - blockPos ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The position of the block for which the redstone power is being retrieved.
        - direction (`"up", "down", "north", "south", "east", "west"`, optional) - The direction of the redstone signal. If not specified, the maximum power will be returned.
@@ -58,42 +68,55 @@ Represents the Minecraft dimension world.
           - `east` - The eastern side of the block.
           - `west` - The western side of the block.
     - **Returns**: `number`
- - #### getRedstonePowerFromNeighbors() - Retrieves the redstone power level from neighboring blocks.
+ - #### getRedstonePowerFromNeighbors()
+    - Retrieves the redstone power level from neighboring blocks.
     - **Arguments:**
        - blockPos ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The position of the block from which redstone power will be retrieved.
     - **Returns**: `number`
- - #### isBlockPowered() - Checks if the specified block is powered.
+ - #### isBlockPowered()
+    - Checks if the specified block is powered.
     - **Arguments:**
        - blockPos ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of the block to check.
     - **Returns**: `boolean`
- - #### getLight() - Retrieves the light level at the specified block position.
+ - #### getLight()
+    - Retrieves the light level at the specified block position.
     - **Arguments:**
        - blockPos ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of the block to check.
     - **Returns**: `number`
- - #### isBlockAir() - Checks if the specified block is air.
+ - #### isBlockAir()
+    - Checks if the specified block is air.
     - **Arguments:**
        - blockPos ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of the block to check.
     - **Returns**: `boolean`
- - #### isDaytime() - Determines whether it is currently daytime in the world.
+ - #### isDaytime()
+    - Determines whether it is currently daytime in the world.
     - **Returns**: `boolean`
- - #### getDifficulty() - Gets the current difficulty level of the game.
+ - #### getDifficulty()
+    - Gets the current difficulty level of the game.
     - **Returns**: `string`
- - #### isRaining() - Checks if it is currently raining in the world.
+ - #### isRaining()
+    - Checks if it is currently raining in the world.
     - **Returns**: `boolean`
- - #### isThundering() - Determines whether there is a thunderstorm in the world.
+ - #### isThundering()
+    - Determines whether there is a thunderstorm in the world.
     - **Returns**: `boolean`
- - #### getPlayersCountOnServer() - Retrieves the total number of players currently connected to the server.
+ - #### getPlayersCountOnServer()
+    - Retrieves the total number of players currently connected to the server.
     - **Returns**: `number`
- - #### getPlayersCountInWorld() - Retrieves the number of players currently present in the world.
+ - #### getPlayersCountInWorld()
+    - Retrieves the number of players currently present in the world.
     - **Returns**: `number`
- - #### getPlayers() - Gets a list of all players in the current context.
+ - #### getPlayers()
+    - Gets a list of all players in the current context.
     - **Returns**: table{<[`Player`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#player)>}
- - #### getEntitiesInSquare() - Retrieves a list of all entities within the specified square area.
+ - #### getEntitiesInSquare()
+    - Retrieves a list of all entities within the specified square area.
     - **Arguments:**
        - blockPos1 ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of one corner of the square.
        - blockPos2 ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of the opposite corner of the square.
     - **Returns**: table{<[`Entity`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#entity)>}
- - #### getPlayersInSquare() - Retrieves a list of all players within the specified square area.
+ - #### getPlayersInSquare()
+    - Retrieves a list of all players within the specified square area.
     - **Arguments:**
        - blockPos1 ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of one corner of the square.
        - blockPos2 ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of the opposite corner of the square.
