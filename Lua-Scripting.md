@@ -33,6 +33,7 @@ while os.time() < endTime do
 end
 world.executeCommand("title @a title {\"text\":\"Go!\"}")
 ```
+##
 ### Best Practices for MLS:
  - Use descriptive thread names when starting scripts via /script run to easily identify and manage running scripts.
  - Clean up after yourself - if your script creates entities or blocks, consider removing them when the script stops.
