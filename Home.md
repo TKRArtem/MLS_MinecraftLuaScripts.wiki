@@ -1,10 +1,10 @@
 ## Welcome to the **Minecraft Lua Scripts** wiki!
 
-### [Introduction](../Introduction)
-### [Commands](../Commands)
-### [Lua Scripting](../Lua-Scripting)
-### [Classes](../Classes)
-### [Examples](../Examples)
+### [Introduction](Introduction)
+### [Commands](Commands)
+### [Lua Scripting](Lua-Scripting)
+### [Classes](Classes)
+### [Examples](Examples)
 
 ##
 
