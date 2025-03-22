@@ -14,4 +14,4 @@ This framework is not designed to replace or cheat the Minecraft experience. Ins
  - Server Owners: Automate management tasks, player interactions, and world features to keep your server running smoothly.
  - Minigame Designers: Build intricate, automated minigames with custom rules, triggers, and actions.
  - Lua Enthusiasts: Whether you're a beginner or experienced, use the power of Lua scripting to build your own automation and systems.
-### **Explore, experiment, and see how the Minecraft Lua Scripts Framework can transform your world!**
+**Explore, experiment, and see how the Minecraft Lua Scripts Framework can transform your world!**
