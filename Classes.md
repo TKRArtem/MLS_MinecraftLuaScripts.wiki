@@ -7,7 +7,7 @@ Below are all the classes and their fields.
 Represents the server in Minecraft.
 
 ### Functions:
- - getWorld()
+ - #### getWorld()
     - Retrieves the dimension world by its ID.
     - **Arguments:**
        - dimensionID (`number`) - The ID of the dimension.
@@ -121,3 +121,34 @@ Represents the Minecraft dimension world.
        - blockPos1 ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of one corner of the square.
        - blockPos2 ([`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)) - The coordinates of the opposite corner of the square.
     - **Returns**: table{<[`Player`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#player)>}
+
+## BlockPos
+Represents the position of a block in the world.
+
+### Fields:
+ - #### x (`number`)
+    - The x-coordinate of the block's position.
+ - #### y (`number`)
+    - The y-coordinate of the block's position.
+ - #### z (`number`)
+    - The z-coordinate of the block's position.
+
+## Entity
+Represents an entity in the game.
+
+### Functions:
+ - #### getDisplayName() - Retrieves the display name of the entity.
+    - **Returns**: `string`
+ - #### getId() - Retrieves the unique UUID of the entity.
+    - **Returns**: `string`
+ - #### getPosition() - Gets the current position of the entity in the world.
+    - **Returns**: [`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)
+ - #### getLookingBlockPosition() - Determines the position of the block the entity is currently looking at.
+    - **Arguments**:
+       - distance (`number`, optional) - The maximum distance to check for the block being looked at. Defaults to 512 if not specified.
+    - **Returns**: [`BlockPos`](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#blockpos)
+
+## Player
+ - *extends* [Entity](https://github.com/TKRArtem/MLS_MinecraftLuaScripts/wiki/Classes#entity)
+
+Represents a player in the game.
